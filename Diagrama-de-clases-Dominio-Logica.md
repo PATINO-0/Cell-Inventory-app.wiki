@@ -1,1 +1,3 @@
-<img width="1093" height="917" alt="Diagrama de clases Dominio_Logica (1)" src="https://github.com/user-attachments/assets/3d6710dd-6c9a-4c9d-8bb6-30053a64cf26" />
+
+<img width="2272" height="1300" alt="Vista Logica_Clases (1)" src="https://github.com/user-attachments/assets/e7801207-1665-4bcc-afa2-c889e6dd5c55" />
+
