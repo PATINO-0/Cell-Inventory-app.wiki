@@ -1,1 +1,12 @@
-<img width="1395" height="1200" alt="Diagrama de flujo_contexto" src="https://github.com/user-attachments/assets/b681bf32-2f8e-47b8-9424-8ac972f2a178" />
+<img
+  src="https://github.com/user-attachments/assets/921a0b7e-c495-4f07-a886-7d5902ce3bed"
+  alt="Screenshot 2026-06-03 143510"
+  style="
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    object-fit: contain;
+  "
+/>
