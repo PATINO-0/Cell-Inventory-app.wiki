@@ -1,1 +1,3 @@
-<img width="2911" height="861" alt="Diagrama de componentes_Funcional (5)" src="https://github.com/user-attachments/assets/2c59d3c9-a6d0-4b7f-b685-81c955b366a5" />
+
+<img width="1382" height="361" alt="Vista Funcional_Componentes" src="https://github.com/user-attachments/assets/1c2bd1c7-52f8-4cbd-a92c-f28f608e6807" />
+
