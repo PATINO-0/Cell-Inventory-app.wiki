@@ -1,1 +1,3 @@
-<img width="3613" height="1346" alt="Diagrama de clases Diseño_Desarrollo (1)" src="https://github.com/user-attachments/assets/728527ee-bfcf-402a-a7eb-042919ee704b" />
+
+<img width="5441" height="3144" alt="Untitled" src="https://github.com/user-attachments/assets/58266b4e-bb77-4c9d-98a7-38ba40b52bfe" />
+
